@@ -12,7 +12,7 @@
     "build:portable": "node scripts/portable.mjs"
   },
   "dependencies": {
-    "@fontsource-variable/inter-tight": "^5.2.5",
+    "@fontsource-variable/inter-tight": "^5.3.1",
     "@fontsource/jetbrains-mono": "^5.2.5",
     "@react-three/drei": "^10.7.6",
     "@react-three/fiber": "^9.4.0",
