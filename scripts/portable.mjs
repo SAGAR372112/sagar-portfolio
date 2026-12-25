@@ -4,7 +4,7 @@ import {portfolio} from '../components/Portfolio.ts'
 import {title,description} from '../lib/data.ts'
 mkdirSync('out',{recursive:true})
 cpSync('public','out',{recursive:true})
-cpSync('app/globals.css','out/globals.css')
+writeFileSync('out/globals.css',readFileSync('app/globals.css','utf8').replace('../public/Inter.woff2','/Inter.woff2'))
 for (const name of ['effects','choreography','pipeline','stack','interaction','data']) {
  const source=readFileSync('lib/'+name+'.ts','utf8')
  writeFileSync('out/'+name+'.js',stripTypeScriptTypes(source).replaceAll(".ts'",".js'"))

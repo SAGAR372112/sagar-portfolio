@@ -1,13 +1,9 @@
-const isGitHubPages = process.env.GITHUB_ACTIONS === 'true';
-
-const nextConfig = {
+const basePath = process.env.GITHUB_ACTIONS === 'true' ? '/sagar-portfolio' : ''
+export default {
   output: 'export',
-  basePath: isGitHubPages ? '/sagar-portfolio' : '',
+  basePath,
+  env: { NEXT_PUBLIC_BASE_PATH: basePath },
   trailingSlash: true,
-  images: {
-    unoptimized: true,
-  },
-  devIndicators: false,
-};
-
-export default nextConfig;
+  images: { unoptimized: true },
+  devIndicators: false
+}
