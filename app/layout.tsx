@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import './tailwind.css'
-import '@fontsource-variable/inter-tight/latin.css'
+import '@fontsource-variable/inter-tight/index.css'
 import '@fontsource/jetbrains-mono/latin-400.css'
 import './globals.css'
 import { title, description } from '../lib/data.ts'
